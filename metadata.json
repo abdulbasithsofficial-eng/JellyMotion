@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Editor",
+  "description": "Premium AI-powered photo and video editor with cinematic filters, professional adjustment tools, and smart audio-visual effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
